@@ -48,7 +48,7 @@ const PAGES = {
     },
     socialLabel: "02 / INSTAGRAM REELS",
     longformLabel: "03 / FULL EPISODES",
-    socialIntro: "Character-led moments cut for the feed, from quizzes and guest anecdotes to recipes and playful format pieces like the Bake Off tribute. I’ve cut 193 reels for the show since June 2026, with more than 125 million views between them. These eight alone have drawn more than 20 million (as of December 2026).",
+    socialIntro: "Character-led moments cut for the feed, from quizzes and guest anecdotes to recipes and playful format pieces like the Bake Off tribute. I’ve cut over 200 reels for the show since June 2026, with more than 125 million views between them. These eight alone have drawn more than 20 million (as of December 2026).",
     reels: [
       {id:"DePNOdDJC1f", caption:"The smash cheeseburger that left Andrew Garfield reeling", stats:"6.2M views"},
       {id:"DbLTBKzIjzG", caption:"Tom Holland on why Hot Ones is hardcore", stats:"3.2M views"},
