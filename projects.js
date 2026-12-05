@@ -48,15 +48,16 @@ const PAGES = {
     },
     socialLabel: "02 / INSTAGRAM REELS",
     longformLabel: "03 / FULL EPISODES",
-    socialIntro: "Character-led, recipe-driven moments cut for the feed, from guest-led hits to playful format pieces like the Bake Off and Grand Designs tributes. These seven reels alone have drawn more than 10.6 million views (as of November 2026).",
+    socialIntro: "Character-led moments cut for the feed, from quizzes and guest anecdotes to recipes and playful format pieces like the Bake Off tribute. I’ve cut 193 reels for the show since June 2026, with more than 125 million views between them. These eight alone have drawn more than 20 million (as of December 2026).",
     reels: [
-      {id:"DePNOdDJC1f", caption:"The smash cheeseburger that left Andrew Garfield reeling", stats:"4.9M views · 145K likes"},
-      {id:"DZR2R6QoYeT", caption:"Emilia Clarke’s love language", stats:"2.4M views · 69.5K likes"},
-      {id:"Dc1FZoUo7hE", caption:"A miso, lime and herb butter spatchcock chicken for Daisy Edgar-Jones", stats:"1.3M views · 37.1K likes"},
-      {id:"DcQY_8hIClK", caption:"Ray Winstone picks his favourite posh nosh", stats:"783K views · 22.7K likes"},
-      {id:"DbaUaGyBVlW", caption:"Tom Holland makes meringues", stats:"646K views · 22.5K likes"},
-      {id:"DdrKCJVIDm3", caption:"A Bake Off-worthy recipe for Alison Hammond and Noel Fielding", stats:"419K views · 12.1K likes"},
-      {id:"DZuNCcbttkf", caption:"Our tribute to Kevin McCloud and Grand Designs", stats:"206K views · 6.9K likes"}
+      {id:"DePNOdDJC1f", caption:"The smash cheeseburger that left Andrew Garfield reeling", stats:"6.2M views"},
+      {id:"DbLTBKzIjzG", caption:"Tom Holland on why Hot Ones is hardcore", stats:"3.2M views"},
+      {id:"Dbu68h1tGiN", caption:"Jamie-Lee O’Donnell’s Quickfire Quiz", stats:"3M views"},
+      {id:"DZR2R6QoYeT", caption:"Emilia Clarke’s love language", stats:"2.5M views"},
+      {id:"DeMTyewJG9U", caption:"Andrew Garfield: not a Spider-Man fan?", stats:"2.5M views"},
+      {id:"Dc1FZoUo7hE", caption:"A miso, lime and herb butter spatchcock chicken for Daisy Edgar-Jones", stats:"1.5M views"},
+      {id:"Dd58utQtzr0", caption:"Reece Shearsmith’s Gossip Club", stats:"755K views"},
+      {id:"DdrKCJVIDm3", caption:"A Bake Off-worthy recipe for Alison Hammond and Noel Fielding", stats:"452K views"}
     ],
     longformIntro: "Alongside the socials, I cut full multicamera episodes for YouTube and podcast platforms, stepping in for the show’s lead long-form editor and taking on episodes I’ve asked to edit, like Riz Ahmed’s.",
     episodes: [
