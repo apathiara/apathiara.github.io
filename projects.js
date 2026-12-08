@@ -50,14 +50,14 @@ const PAGES = {
     longformLabel: "03 / FULL EPISODES",
     socialIntro: "Character-led moments cut for the feed, from quizzes and guest anecdotes to recipes and playful format pieces like the Bake Off tribute. I’ve cut over 200 reels for the show since June 2026, with more than 125 million views between them. These eight alone have drawn more than 20 million (as of December 2026).",
     reels: [
-      {id:"DePNOdDJC1f", caption:"The smash cheeseburger that left Andrew Garfield reeling", stats:"6.2M views"},
+      {id:"DePNOdDJC1f", caption:"The smash cheeseburger that left Andrew Garfield reeling", stats:"6.3M views"},
       {id:"DbLTBKzIjzG", caption:"Tom Holland on why Hot Ones is hardcore", stats:"3.2M views"},
       {id:"Dbu68h1tGiN", caption:"Jamie-Lee O’Donnell’s Quickfire Quiz", stats:"3M views"},
       {id:"DZR2R6QoYeT", caption:"Emilia Clarke’s love language", stats:"2.5M views"},
-      {id:"DeMTyewJG9U", caption:"Andrew Garfield: not a Spider-Man fan?", stats:"2.5M views"},
+      {id:"DeMTyewJG9U", caption:"Andrew Garfield: not a Spider-Man fan?", stats:"2.6M views"},
       {id:"Dc1FZoUo7hE", caption:"A miso, lime and herb butter spatchcock chicken for Daisy Edgar-Jones", stats:"1.5M views"},
-      {id:"Dd58utQtzr0", caption:"Reece Shearsmith’s Gossip Club", stats:"755K views"},
-      {id:"DdrKCJVIDm3", caption:"A Bake Off-worthy recipe for Alison Hammond and Noel Fielding", stats:"452K views"}
+      {id:"Dd58utQtzr0", caption:"Reece Shearsmith’s Gossip Club", stats:"759K views"},
+      {id:"DdrKCJVIDm3", caption:"A Bake Off-worthy recipe for Alison Hammond and Noel Fielding", stats:"454K views"}
     ],
     longformIntro: "Alongside the socials, I cut full multicamera episodes for YouTube and podcast platforms, stepping in for the show’s lead long-form editor and taking on episodes I’ve asked to edit, like Riz Ahmed’s.",
     episodes: [
